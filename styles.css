@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+.top-navbar{
+    display: flex;
+    padding: 2rem 6rem;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.logo h2{
+    font-size: 2rem;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+}
+
+.nav-links{
+    display: flex;
+    gap: 4.6rem;
+    font-size: 1rem;
+}
+
+.nav-links a{
+    color: black;
+    text-decoration: none;
+}
+
+.icons{
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.hero-container{
+    background-image: url("assets/bg.png");
+    height: 85vh;
+    background-size: contain;
+}
+
+.hero-content{
+    background-color: #FFF3E3;
+    width: 40%;
+    padding: 3rem 2rem;
+    float: right;
+    margin-top: 10rem;
+    margin-right: 2rem;
+}
+.hero-content h1{
+    font-size: 3.25rem;
+    color: #B88E2F;
+    margin: 1rem 0;
+}
+
+.hero-content button{
+    background-color: #B88E2F;
+    border: none;
+    color: white;
+    padding: 1rem 2.5rem;
+    font: inherit;
+    margin-top: 2rem;
+}
+
+#range{
+    padding: 3rem 6rem;
+    text-align: center;
+}
+
+.range-pictures{
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+    gap: 15px;
+}
+.range-picture p{
+    margin-top: 1rem;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+
+/* tab styling */
+@media (max-width: 800px){
+    .top-navbar{
+        padding: 0;
+    }
+    .nav-links{
+        gap: 1rem;
+    }
+    .range-pictures{
+        flex-direction: column;
+    }
+}
